@@ -40,7 +40,6 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .gcard{display:flex;flex-direction:column;align-items:center;gap:8px;padding:20px 10px;border-radius:22px;background:linear-gradient(135deg,var(--rose),var(--rose2));color:#fff;font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 10px 26px rgba(255,93,122,.4)}
 .gcard span{font-size:40px;line-height:1}
 .gcard small{font-weight:700;font-size:14px;opacity:.9}
-.gcard:nth-child(3){grid-column:1/-1}
 .gcard:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){.frame img{transition:none}.heart{display:none}h1.bump{animation:none}}
 #intro{display:flex;flex-direction:column;align-items:center;gap:30px;margin-top:16vh;transition:opacity .7s ease}
@@ -74,7 +73,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
   <p>Ты — лучшее, что со мной случилось</p>
   <div class="grid" id="grid"></div>
   <h3 class="pick">Выбери игру</h3>
-  <div class="games"><a class="gcard" href="game.html"><span>💎</span>Три в ряд<small id="r1"></small></a><a class="gcard" href="dash.html"><span>🏃</span>Love Dash<small id="r2"></small></a><a class="gcard" href="memory.html"><span>🃏</span>Найди пару<small id="r3"></small></a></div>
+  <div class="games"><a class="gcard" href="game.html"><span>💎</span>Три в ряд<small id="r1"></small></a><a class="gcard" href="dash.html"><span>🏃</span>Love Dash<small id="r2"></small></a><a class="gcard" href="memory.html"><span>🃏</span>Найди пару<small id="r3"></small></a><a class="gcard" href="snake.html"><span>🐍</span>Змейка<small id="r4"></small></a><a class="gcard" href="tower.html"><span>🏠</span>Башня<small id="r5"></small></a><a class="gcard" href="fight.html"><span>🥊</span>Победи обиду<small id="r6"></small></a></div>
  </section>
 </main>
 <script>
@@ -122,7 +121,7 @@ yes.addEventListener('click',()=>{
  for(let i=0;i<40;i++)setTimeout(heart,i*60);
  setInterval(heart,250);
 });
-try{[['lovematch_top','r1'],['lovedash_top','r2'],['lovememory_top','r3']].forEach(([k,id])=>{const l=JSON.parse(localStorage.getItem(k))||[];document.getElementById(id).textContent=l.length?'🏆 '+l[0].s:'Рекорда нет'})}catch(e){}
+try{[['lovematch_top','r1'],['lovedash_top','r2'],['lovememory_top','r3'],['lovesnake_top','r4'],['lovetower_top','r5'],['lovefight_top','r6']].forEach(([k,id])=>{const l=JSON.parse(localStorage.getItem(k))||[];document.getElementById(id).textContent=l.length?'🏆 '+l[0].s:'Рекорда нет'})}catch(e){}
 if(location.hash=='#games'){intro.style.display='none';yes.click()}
 </script>
 </body>
